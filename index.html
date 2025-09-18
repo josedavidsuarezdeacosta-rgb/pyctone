@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulacro Villarreal 2025</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Simulacro Presencial de Admisión</h1>
+    <h2>Villarreal - 2025</h2>
+    <div class="acciones">
+      <button id="btnPago">Adjuntar pago</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <img src="img12.png" alt="Simulacro Villarreal 2025">
+    </section>
+  </main>
+
+  <!-- Ventana Modal -->
+  <div id="modalPago" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar">&times;</span>
+      <h3>Adjuntar comprobante de pago</h3>
+      <form>
+        <label for="nombre">Nombre y Apellido</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="grado">Grado</label>
+        <select id="grado" name="grado" required>
+          <option value="">-- Seleccione --</option>
+          <option value="1">1° de secundaria</option>
+          <option value="2">2° de secundaria</option>
+          <option value="3">3° de secundaria</option>
+          <option value="4">4° de secundaria</option>
+          <option value="5">5° de secundaria</option>
+        </select>
+
+        <label for="archivo">Seleccionar comprobante</label>
+        <input type="file" id="archivo" accept="image/*,.pdf" required>
+
+        <button type="button" id="btnQuitar">Quitar archivo</button>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 - Organización Lewis</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
